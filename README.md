@@ -2,7 +2,7 @@
 - 🏫 I'm now studying in NPU.
 - 👀 I’m interested in Computer Vision,vEmbodied AI, UAV Visual Language Navigation,  Fine-grained Action Recognition, etc.
 - 🌱 I’m currently learning C++ and Python.
-- 📫 Contact me through lozumi@qq.com or lozumi.everkine@gmail.com.
+- 📫 Contact me through nico.liu@mail.nwpu.edu.cn or lozumi.everkine@gmail.com.
 
 ---
 
