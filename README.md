@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Lozumi
-- 🏫 I'm now studying in NPU.
-- 👀 I’m interested in Computer Vision,vEmbodied AI, UAV Visual Language Navigation,  Fine-grained Action Recognition, etc.
-- 🌱 I’m currently learning C++ and Python.
+- 🏫 I'm now studying in Northwestern Polytechnical University.
+- 👀 I’m interested in Computer Vision, Embodied AI, UAV Vision-and-Language Navigation, Fine-grained Human Action Recognition, etc.
 - 📫 Contact me through like.liu@mail.nwpu.edu.cn or lozumi.everkine@gmail.com.
 
 ---
