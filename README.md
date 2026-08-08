@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @Lozumi
 - 🏫 I'm now studying in Nanyang Technological University.
 - 👀 I’m interested in Embodied AI, UAV VLN, Spatial Intelligence, Fine-grained Human Action Recognition, etc.
-- 📫 Contact me through lliu040@e.ntu.edu.sg or like_liu@foxmail.com.
+- 📫 Contact me through like.liu@mail.nwpu.edu.cn or lliu040@e.ntu.edu.sg or like_liu@foxmail.com.
